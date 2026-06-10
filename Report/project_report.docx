@@ -1,0 +1,136 @@
+# Supervised Classification Model Report
+
+## Project Title
+
+Customer Churn Prediction Using Machine Learning
+
+---
+
+## Objective
+
+The objective of this project is to build and evaluate supervised machine learning classification models to predict customer churn. The project compares multiple algorithms and evaluates their performance using different classification metrics.
+
+---
+
+## Dataset Information
+
+The dataset used in this project is the Customer Churn Dataset. It contains customer-related information such as demographics, account details, and service usage patterns.
+
+### Dataset Features
+
+Some important features include:
+
+* Gender
+* SeniorCitizen
+* MonthlyCharges
+* TotalCharges
+* Contract
+* InternetService
+
+### Target Variable
+
+* Churn
+
+  * 1 = Customer left the service
+  * 0 = Customer stayed
+
+---
+
+## Data Preprocessing
+
+The following preprocessing steps were performed before training the models:
+
+1. Loaded the dataset using Pandas
+2. Checked dataset shape and missing values
+3. Handled missing values using SimpleImputer
+4. Encoded categorical variables using LabelEncoder
+5. Split the dataset into training and testing sets
+6. Applied feature scaling using StandardScaler
+
+---
+
+## Machine Learning Models Used
+
+### 1. Logistic Regression
+
+Logistic Regression is a linear classification algorithm used for binary classification problems.
+
+### 2. Random Forest Classifier
+
+Random Forest is an ensemble learning algorithm that combines multiple decision trees to improve prediction accuracy.
+
+---
+
+## Model Evaluation Metrics
+
+The following metrics were used to evaluate model performance:
+
+* Accuracy
+* Precision
+* Recall
+* F1 Score
+* ROC-AUC Score
+
+Cross-validation was also performed to check model stability.
+
+---
+
+## Results and Comparison
+
+### Logistic Regression
+
+* Moderate prediction performance
+* Faster training time
+* Lower ROC-AUC compared to Random Forest
+
+### Random Forest
+
+* Higher prediction accuracy
+* Better precision and recall
+* Improved F1 Score
+* Best ROC-AUC score among the models
+
+### Final Observation
+
+Random Forest performed better than Logistic Regression because it achieved higher:
+
+* Accuracy
+* Precision
+* Recall
+* F1 Score
+* ROC-AUC
+
+---
+
+## Visualizations Included
+
+The project includes:
+
+* ROC Curve
+* Confusion Matrix
+* Model comparison metrics
+
+---
+
+## Conclusion
+
+This project successfully demonstrated supervised machine learning classification using multiple algorithms. After comparing both models, Random Forest was selected as the best-performing model for customer churn prediction.
+
+The project also helped understand:
+
+* Data preprocessing
+* Feature engineering
+* Model training
+* Cross-validation
+* Classification evaluation metrics
+
+---
+
+## Tools and Technologies Used
+
+* Python
+* Pandas
+* NumPy
+* Scikit-learn
+* Matplotlib
+* Jupyter Notebook / VS Code
